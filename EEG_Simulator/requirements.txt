@@ -1,0 +1,9 @@
+mne>=1.6.0
+numpy>=1.24.0
+PyQt5>=5.15.0
+pyqtgraph>=0.13.0
+qasync>=0.27.0
+websockets>=12.0
+qrcode[pil]>=7.4.2
+Pillow>=10.0.0
+pyinstaller>=6.0.0

@@ -1,0 +1,42 @@
+{
+  "expo": {
+    "name": "EEG Reader",
+    "slug": "eeg-reader",
+    "version": "1.0.0",
+    "sdkVersion": "54.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "dark",
+    "icon": "./assets/logo.png",
+    "splash": {
+      "image": "./assets/logo.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#080818"
+    },
+    "plugins": [
+      [
+        "expo-camera",
+        {
+          "cameraPermission": "Allow EEG Reader to access your camera to scan QR codes."
+        }
+      ]
+    ],
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "com.student.eegreader"
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/logo.png",
+        "backgroundColor": "#080818"
+      },
+      "package": "com.minou.eegreader",
+      "versionCode": 1
+    },
+    "extra": {
+      "eas": {
+        "projectId": "037c440f-6b08-4934-916d-08548082c5e7"
+      }
+    },
+    "owner": "minou-205"
+  }
+}
